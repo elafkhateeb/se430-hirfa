@@ -2,3 +2,6 @@ build/
 *.db
 __pycache__/
 coverage/jacoco.exec
+docgen_data.py
+docgen_tables.py
+gen_doc.py
